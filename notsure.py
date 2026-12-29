@@ -3,3 +3,8 @@
 import random
 
 print( random.randrange(1,15))
+
+
+import random
+
+print(random.randrange(1,100))

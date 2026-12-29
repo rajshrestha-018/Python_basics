@@ -1,6 +1,6 @@
 x = 2
 y = 7.8
-z = 4j
+z = 4
 
 a = float(x)
 
@@ -17,3 +17,11 @@ print(type(a))
 print(type(b))
 print(type(c))
 
+#age = input("Enter your age: ")
+#print(age, int(age)+1)
+
+
+#Type conversion & Type casting
+
+print(1 + 2.8) #implicit type conversion
+print(1 + int(2.8)) #explicit type conversion 
